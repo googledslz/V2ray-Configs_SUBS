@@ -105,6 +105,7 @@
                 "🇳🇱 33 - NL - SS/AEAD - 8080",
                 "🇺🇸 43 - US - SS/AEAD - 443",
                 "🇺🇸 61 - US - SS/AEAD - 45341",
+                "🇸🇬 117 - SG - SS/AEAD - 48048",
                 "🇫🇷 119 - FR - SS/AEAD - 443",
                 "🇺🇸 137 - US - SS/AEAD - 443",
                 "🇺🇸 138 - US - SS/AEAD - 443",
@@ -167,8 +168,8 @@
                 "🇪🇸 288 - ES - SS/AEAD - 443",
                 "🇯🇵 530 - JP - SS/AEAD - 5555",
                 "🇯🇵 528 - JP - SS/AEAD - 5555",
+                "🇯🇵 532 - JP - SS/AEAD - 5555",
                 "🇯🇵 534 - JP - SS/AEAD - 5555",
-                "🇯🇵 533 - JP - SS/AEAD - 5555",
                 "🇯🇵 535 - JP - SS/AEAD - 5555",
                 "🇯🇵 537 - JP - SS/AEAD - 5555",
                 "🇯🇵 538 - JP - SS/AEAD - 5555",
@@ -374,6 +375,7 @@
                 "🇺🇸 38 - US - VMess/TLS - 1270",
                 "🇯🇵 43 - JP - VMess/WS - 8081",
                 "🇯🇵 45 - JP - VMess/WS - 80",
+                "🇯🇵 46 - JP - VMess/WS - 80",
                 "🇯🇵 47 - JP - VMess/WS - 80",
                 "🇯🇵 44 - JP - VMess/WS - 8081",
                 "🇯🇵 48 - JP - VMess/TLS - 1270",
@@ -891,6 +893,7 @@
                 "🇳🇱 33 - NL - SS/AEAD - 8080",
                 "🇺🇸 43 - US - SS/AEAD - 443",
                 "🇺🇸 61 - US - SS/AEAD - 45341",
+                "🇸🇬 117 - SG - SS/AEAD - 48048",
                 "🇫🇷 119 - FR - SS/AEAD - 443",
                 "🇺🇸 137 - US - SS/AEAD - 443",
                 "🇺🇸 138 - US - SS/AEAD - 443",
@@ -953,8 +956,8 @@
                 "🇪🇸 288 - ES - SS/AEAD - 443",
                 "🇯🇵 530 - JP - SS/AEAD - 5555",
                 "🇯🇵 528 - JP - SS/AEAD - 5555",
+                "🇯🇵 532 - JP - SS/AEAD - 5555",
                 "🇯🇵 534 - JP - SS/AEAD - 5555",
-                "🇯🇵 533 - JP - SS/AEAD - 5555",
                 "🇯🇵 535 - JP - SS/AEAD - 5555",
                 "🇯🇵 537 - JP - SS/AEAD - 5555",
                 "🇯🇵 538 - JP - SS/AEAD - 5555",
@@ -1160,6 +1163,7 @@
                 "🇺🇸 38 - US - VMess/TLS - 1270",
                 "🇯🇵 43 - JP - VMess/WS - 8081",
                 "🇯🇵 45 - JP - VMess/WS - 80",
+                "🇯🇵 46 - JP - VMess/WS - 80",
                 "🇯🇵 47 - JP - VMess/WS - 80",
                 "🇯🇵 44 - JP - VMess/WS - 8081",
                 "🇯🇵 48 - JP - VMess/TLS - 1270",
@@ -1694,6 +1698,14 @@
         },
         {
             "type": "shadowsocks",
+            "tag": "🇸🇬 117 - SG - SS/AEAD - 48048",
+            "server": "lists.damnsanket.link",
+            "server_port": 48048,
+            "method": "chacha20-ietf-poly1305",
+            "password": "wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj"
+        },
+        {
+            "type": "shadowsocks",
             "tag": "🇫🇷 119 - FR - SS/AEAD - 443",
             "server": "23.162.152.245",
             "server_port": 443,
@@ -2190,16 +2202,16 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "🇯🇵 534 - JP - SS/AEAD - 5555",
-            "server": "47.91.2.13",
+            "tag": "🇯🇵 532 - JP - SS/AEAD - 5555",
+            "server": "47.74.9.21",
             "server_port": 5555,
             "method": "aes-256-gcm",
             "password": "123456"
         },
         {
             "type": "shadowsocks",
-            "tag": "🇯🇵 533 - JP - SS/AEAD - 5555",
-            "server": "47.91.16.50",
+            "tag": "🇯🇵 534 - JP - SS/AEAD - 5555",
+            "server": "47.91.2.13",
             "server_port": 5555,
             "method": "aes-256-gcm",
             "password": "123456"
@@ -4582,6 +4594,25 @@
                 "path": "/cctv13.m3u8",
                 "headers": {
                     "Host": "jp01.a0a.xyz"
+                }
+            },
+            "tls": {
+                "enabled": false
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "🇯🇵 46 - JP - VMess/WS - 80",
+            "server": "168.138.43.75",
+            "server_port": 80,
+            "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
+            "security": "auto",
+            "alter_id": 0,
+            "transport": {
+                "type": "ws",
+                "path": "/cctv13.m3u8",
+                "headers": {
+                    "Host": null
                 }
             },
             "tls": {
